@@ -1,0 +1,1812 @@
+/*==================================================
+            FACILITIES CSS
+==================================================*/
+
+/*==================================================
+            SECTION SPACING
+==================================================*/
+
+section {
+    padding: 100px 10px;
+}
+
+.container {
+    width: 100%;
+    max-width: 100%;
+    padding: 0 14px;
+    margin: 0 auto;
+}
+
+
+/*==================================================
+            COMMON SECTION TAG
+==================================================*/
+
+.section-tag {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 18px;
+    margin-bottom: 20px;
+}
+
+.section-tag p {
+    color: #FFD700;
+    font-size: 18px;
+    letter-spacing: 5px;
+    font-weight: 700;
+    text-align: center;
+}
+
+.line {
+    width: 80px;
+    height: 2px;
+    background: #FFD700;
+    flex-shrink: 0;
+}
+
+
+/*==================================================
+            SECTION TITLE
+==================================================*/
+
+.section-title {
+    text-align: center;
+    font-size: clamp(38px, 5vw, 62px);
+    line-height: 1.1;
+    margin-bottom: 20px;
+    color: #fff;
+}
+
+.section-title span {
+    display: block;
+    color: #FFD700;
+}
+
+.section-subtitle {
+    width: 100%;
+    max-width: 760px;
+    margin:0 auto;
+    text-align: center;
+    font-size: 20px;
+    line-height: 1.8;
+    color: #cfcfcf;
+}
+
+
+/*==================================================
+            FACILITY BANNER
+==================================================*/
+
+.facility-banner {
+    padding-top: 30px;
+}
+
+.banner-image {
+    position: relative;
+    width: 100%;
+    overflow: hidden;
+    border-radius: 25px;
+}
+
+.banner-image img {
+    display: block;
+    width: 100%;
+    height: auto;
+    object-fit: cover;
+}
+
+.banner-image:hover img {
+    transform: scale(1.05);
+}
+
+
+/*==================================================
+            BANNER OVERLAY
+==================================================*/
+
+.banner-overlay {
+    position: absolute;
+    inset: 0;
+
+    background: linear-gradient(to bottom,
+            rgba(0, 0, 0, 0.05),
+            rgba(0, 0, 0, 0.85));
+
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+
+    padding: 70px;
+}
+
+.banner-overlay h2 {
+    font-size: clamp(32px, 5vw, 60px);
+    line-height: 1.1;
+    margin-bottom: 15px;
+    color: #fff;
+}
+
+.banner-overlay h2 span {
+    color: #FFD700;
+    display: block;
+}
+
+.banner-overlay p {
+    max-width: 600px;
+    font-size: 20px;
+    color: #E5E5E5;
+    line-height: 1.8;
+}
+
+
+/*==================================================
+            COMMON HEADING
+==================================================*/
+
+.heading {
+    text-align: center;
+    margin-bottom: 60px;
+    margin-top: 8px;
+}
+
+.heading h2 {
+    font-size: clamp(35px, 4vw, 54px);
+    color: #fff;
+    margin-bottom: 15px;
+}
+
+.heading p {
+    font-size: 19px;
+    color: #BDBDBD;
+    line-height: 1.7;
+}
+
+
+/*==================================================
+            OUR FACILITIES GRID
+==================================================*/
+
+.facility-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 35px;
+}
+
+
+/*==================================================
+            FACILITY CARD
+==================================================*/
+
+.facility-card {
+    position: relative;
+    overflow: hidden;
+
+    background: #101010;
+
+    border: 1px solid rgba(255, 255, 255, .08);
+
+    border-radius: 25px;
+
+    padding: 45px 30px;
+
+    text-align: center;
+
+    margin-top: 10px;
+
+    transition:
+        transform .45s ease,
+        border-color .45s ease,
+        box-shadow .45s ease;
+}
+
+.facility-card::before {
+    content: "";
+
+    position: absolute;
+
+    top: 0;
+    left: 0;
+
+    width: 100%;
+    height: 4px;
+
+    background: #FFD700;
+
+    transform: scaleX(0);
+
+    transition: .45s ease;
+}
+
+.facility-card:hover::before {
+    transform: scaleX(1);
+}
+
+.facility-card:hover {
+    transform: translateY(-12px);
+
+    border-color: #FFD700;
+
+    box-shadow:
+        0 20px 40px rgba(0, 0, 0, .4),
+        0 0 30px rgba(255, 215, 0, .15);
+}
+
+
+/*==================================================
+            FACILITY ICON
+==================================================*/
+
+.facility-card i {
+    width: 90px;
+    height: 90px;
+
+    margin: 0 auto 25px;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    border-radius: 50%;
+
+    font-size: 34px;
+
+    color: #FFD700;
+
+    background: #1A1A1A;
+
+    transition: .4s ease;
+}
+
+.facility-card:hover i {
+    background: #FFD700;
+    color: #111;
+    transform: rotate(10deg);
+}
+
+
+/*==================================================
+            FACILITY CARD TEXT
+==================================================*/
+
+.facility-card h3 {
+    font-size: 30px;
+    line-height: 1.2;
+    margin-bottom: 18px;
+    color: #fff;
+}
+
+.facility-card p {
+    font-size: 18px;
+    line-height: 1.8;
+    color: #D0D0D0;
+}
+
+
+/*==========================================
+        PREMIUM AMENITIES
+==========================================*/
+
+.amenities {
+
+    background: #090909;
+
+}
+
+.amenities-grid {
+
+    display: grid;
+
+    grid-template-columns: repeat(2, 1fr);
+
+    gap: 25px;
+
+}
+
+.amenity {
+
+    background: #101010;
+
+    border: 1px solid rgba(255, 255, 255, .08);
+
+    border-radius: 18px;
+
+    padding: 22px 28px;
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 18px;
+
+    transition: .4s;
+
+}
+
+.amenity:hover {
+
+    transform: translateY(-8px);
+
+    border-color: #FFD700;
+
+    box-shadow: 0 15px 30px rgba(255, 215, 0, .10);
+
+}
+
+.amenity i {
+
+    width: 42px;
+    height: 42px;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    background: #FFD700;
+
+    color: #111;
+
+    border-radius: 50%;
+
+    font-size: 18px;
+
+}
+
+.amenity span {
+
+    font-size: 22px;
+    font-weight: 600;
+    color: #fff;
+
+}
+
+/*==================================================
+        PREMIUM AMENITIES RESPONSIVE
+==================================================*/
+
+/*==================================================
+        TABLET
+==================================================*/
+
+@media (max-width: 992px) {
+
+    .amenities {
+        padding: 60px 0;
+    }
+
+    .amenities-grid {
+
+        grid-template-columns: repeat(2, 1fr);
+
+        gap: 20px;
+    }
+
+    .amenity {
+
+        padding: 20px 22px;
+
+        gap: 15px;
+
+        border-radius: 16px;
+    }
+
+    .amenity i {
+
+        width: 40px;
+        height: 40px;
+
+        min-width: 40px;
+
+        font-size: 17px;
+    }
+
+    .amenity span {
+
+        font-size: 18px;
+
+        line-height: 1.3;
+    }
+}
+
+
+/*==================================================
+        MOBILE
+==================================================*/
+
+@media (max-width: 768px) {
+
+    .amenities {
+
+        padding: 45px 0;
+
+        width: 100%;
+    }
+
+    .amenities-grid {
+
+        width: 100%;
+
+        display: grid;
+
+        grid-template-columns: 1fr;
+
+        gap: 14px;
+    }
+
+    .amenity {
+
+        width: 100%;
+
+        min-width: 0;
+
+        padding: 17px 18px;
+
+        gap: 14px;
+
+        border-radius: 15px;
+    }
+
+    .amenity i {
+
+        width: 42px;
+        height: 42px;
+
+        min-width: 42px;
+
+        font-size: 17px;
+    }
+
+    .amenity span {
+
+        font-size: 16px;
+
+        line-height: 1.35;
+
+        word-break: normal;
+    }
+
+    /* Disable large movement on touch */
+
+    .amenity:hover {
+
+        transform: none;
+
+        box-shadow: none;
+    }
+}
+
+
+/*==================================================
+        SMALL MOBILE
+==================================================*/
+
+@media (max-width: 480px) {
+
+    .amenities {
+
+        padding: 35px 0;
+    }
+
+    .amenities-grid {
+
+        gap: 12px;
+    }
+
+    .amenity {
+
+        padding: 15px 15px;
+
+        gap: 12px;
+
+        border-radius: 13px;
+    }
+
+    .amenity i {
+
+        width: 38px;
+        height: 38px;
+
+        min-width: 38px;
+
+        font-size: 15px;
+    }
+
+    .amenity span {
+
+        font-size: 14px;
+
+        line-height: 1.4;
+    }
+}
+
+
+/*==================================================
+        VERY SMALL MOBILE
+==================================================*/
+
+@media (max-width: 360px) {
+
+    .amenity {
+
+        padding: 13px 12px;
+
+        gap: 10px;
+    }
+
+    .amenity i {
+
+        width: 35px;
+        height: 35px;
+
+        min-width: 35px;
+
+        font-size: 14px;
+    }
+
+    .amenity span {
+
+        font-size: 13px;
+    }
+}
+
+/*==================================================
+                GYM EQUIPMENT
+==================================================*/
+
+.gym-equipment {
+    padding: 10px 0;
+    background: #050505;
+}
+
+.equipment-wrapper {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 80px;
+    align-items: center;
+}
+
+.equipment-image {
+    position: relative;
+}
+
+.equipment-image img {
+    width: 100%;
+    height: 650px;
+    object-fit: cover;
+    border-radius: 25px;
+    border: 2px solid rgba(255, 215, 0, .18);
+    transition: .5s;
+    box-shadow: 0 25px 60px rgba(0, 0, 0, .45);
+}
+
+.equipment-image:hover img {
+    transform: scale(1.03);
+}
+
+.small-heading {
+    color: #FFD700;
+    font-size: 18px;
+    font-weight: 700;
+    letter-spacing: 4px;
+    text-transform: uppercase;
+    display: block;
+    margin-bottom: 20px;
+}
+
+.equipment-content h2 {
+    font-size: 58px;
+    line-height: 1.1;
+    color: #fff;
+    margin-bottom: 25px;
+}
+
+.equipment-content h2 span {
+    display: block;
+    color: #FFD700;
+}
+
+.equipment-content p {
+    font-size: 19px;
+    color: #CFCFCF;
+    line-height: 1.9;
+    margin-bottom: 35px;
+}
+
+.equipment-list {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 18px;
+}
+
+.equipment-item {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    background: #111;
+    padding: 18px 22px;
+    border-radius: 16px;
+    border: 1px solid rgba(255, 255, 255, .08);
+    transition: .4s;
+}
+
+.equipment-item:hover {
+    border-color: #FFD700;
+    transform: translateX(8px);
+}
+
+.equipment-item i {
+    width: 42px;
+    height: 42px;
+    border-radius: 50%;
+    background: #FFD700;
+    color: #111;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 16px;
+}
+
+.equipment-item span {
+    color: #fff;
+    font-size: 14px;
+    font-weight: 600;
+}
+
+/*==================================================
+                WHY TRAIN HERE
+==================================================*/
+
+.why-train {
+    padding: 10px 0;
+    background: #090909;
+}
+
+.why-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 30px;
+}
+
+.why-card {
+    background: #111;
+    border-radius: 22px;
+    padding: 45px 30px;
+    text-align: center;
+    border: 1px solid rgba(255, 255, 255, .08);
+    transition: .45s;
+}
+
+.why-card:hover {
+    transform: translateY(-12px);
+    border-color: #FFD700;
+    box-shadow: 0 20px 45px rgba(255, 215, 0, .15);
+}
+
+.why-card i {
+    width: 90px;
+    height: 90px;
+    border-radius: 50%;
+    background: #FFD700;
+    color: #111;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: auto;
+    margin-bottom: 25px;
+    font-size: 34px;
+    transition: .4s;
+}
+
+.why-card:hover i {
+    transform: rotate(10deg) scale(1.1);
+}
+
+.why-card h3 {
+    font-size: 28px;
+    color: #fff;
+    margin-bottom: 15px;
+}
+
+.why-card p {
+    color: #CFCFCF;
+    line-height: 1.8;
+    font-size: 17px;
+}
+
+/*==================================================
+                OPERATING HOURS
+==================================================*/
+
+.operating-hours {
+    padding: 10px 0;
+    background: #050505;
+}
+
+.hours-card {
+    max-width: 900px;
+    margin: auto;
+    background: #111;
+    border-radius: 25px;
+    border: 1px solid rgba(255, 255, 255, .08);
+    overflow: hidden;
+    box-shadow: 0 20px 50px rgba(0, 0, 0, .35);
+}
+
+.hour-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 26px 35px;
+    border-bottom: 1px solid rgba(255, 255, 255, .08);
+    transition: .4s;
+}
+
+.hour-row:last-child {
+    border-bottom: none;
+}
+
+.hour-row:hover {
+    background: #161616;
+}
+
+.hour-row span {
+    color: #fff;
+    font-size: 22px;
+    font-weight: 600;
+}
+
+.hour-row strong {
+    color: #FFD700;
+    font-size: 22px;
+}
+
+
+/*==========================================
+        SCROLL ANIMATION
+==========================================*/
+
+.hidden {
+
+    opacity: 0;
+
+    transform: translateY(80px);
+
+    transition: all .8s ease;
+
+}
+
+.show {
+
+    opacity: 1;
+
+    transform: translateY(0);
+
+}
+
+/*==========================================
+        RIPPLE EFFECT
+==========================================*/
+
+.btn {
+
+    position: relative;
+
+    overflow: hidden;
+
+}
+
+.ripple {
+
+    position: absolute;
+
+    width: 15px;
+    height: 15px;
+
+    border-radius: 50%;
+
+    background: rgba(255, 255, 255, .45);
+
+    transform: translate(-50%, -50%) scale(0);
+
+    animation: ripple .6s linear;
+
+}
+
+@keyframes ripple {
+
+    to {
+
+        transform: translate(-50%, -50%) scale(18);
+
+        opacity: 0;
+
+    }
+
+}
+
+/*==========================================
+        SCROLL TO TOP BUTTON
+==========================================*/
+
+.top-btn {
+
+    position: fixed;
+
+    right: 30px;
+
+    bottom: 30px;
+
+    width: 55px;
+
+    height: 55px;
+
+    border: none;
+
+    border-radius: 50%;
+
+    background: #FFD700;
+
+    color: #111;
+
+    font-size: 20px;
+
+    cursor: pointer;
+
+    opacity: 0;
+
+    visibility: hidden;
+
+    transition: .4s;
+
+    z-index: 999;
+
+    box-shadow: 0 10px 30px rgba(255, 215, 0, .35);
+
+}
+
+.show-top {
+
+    opacity: 1;
+
+    visibility: visible;
+
+}
+
+.top-btn:hover {
+
+    transform: translateY(-6px);
+
+    background: #fff;
+
+}
+
+/*==================================================
+                RESPONSIVE
+==================================================*/
+
+@media(max-width:1100px) {
+
+    .equipment-wrapper {
+        grid-template-columns: 1fr;
+    }
+
+    .equipment-content {
+        text-align: center;
+    }
+
+    .equipment-list {
+        grid-template-columns: 1fr 1fr;
+    }
+
+    .why-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+}
+
+@media(max-width:768px) {
+
+    .equipment-content h2 {
+        font-size: 42px;
+    }
+
+    .equipment-image img {
+        height: 450px;
+    }
+
+    .equipment-list {
+        grid-template-columns: 1fr;
+    }
+
+    .why-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .hour-row {
+        flex-direction: column;
+        gap: 10px;
+        text-align: center;
+    }
+
+    .hour-row span,
+    .hour-row strong {
+        font-size: 18px;
+    }
+
+}
+
+@media(max-width:480px) {
+
+    .equipment-content h2 {
+        font-size: 34px;
+    }
+
+    .small-heading {
+        font-size: 15px;
+    }
+
+    .equipment-content p {
+        font-size: 16px;
+    }
+
+    .why-card {
+        padding: 35px 20px;
+    }
+
+    .why-card h3 {
+        font-size: 24px;
+    }
+
+    .why-card p {
+        font-size: 15px;
+    }
+
+}
+
+/*==================================================
+        FACILITIES RESPONSIVE CSS
+==================================================*/
+
+/* Prevent horizontal overflow */
+html,
+body {
+    width: 100%;
+    max-width: 100%;
+    overflow-x: hidden;
+}
+
+
+/*==================================================
+        TABLET
+==================================================*/
+
+@media (max-width: 992px) {
+
+    section {
+        padding: 20px 0;
+    }
+
+    .container {
+        width: 100%;
+        max-width: 100%;
+        padding: 0 30px;
+        margin: 0 auto;
+    }
+
+    /* Section Tag */
+
+    .section-tag {
+        gap: 12px;
+        margin-bottom: 18px;
+    }
+
+    .section-tag p {
+        font-size: 15px;
+        letter-spacing: 3px;
+        text-align: center;
+    }
+
+    .line {
+        width: 55px;
+    }
+
+    /* Title */
+
+    .section-title {
+        width: 100%;
+        max-width: 850px;
+        margin: 0 auto 20px;
+
+        font-size: clamp(42px, 6vw, 58px);
+        line-height: 1.05;
+
+        text-align: center;
+
+        overflow-wrap: break-word;
+        word-break: normal;
+    }
+
+    .section-title span {
+        display: block;
+    }
+
+    /* Subtitle */
+
+    .section-subtitle {
+        width: 100%;
+        max-width: 700px;
+
+        margin: 0 auto;
+
+        padding: 0 10px;
+
+        font-size: 17px;
+        line-height: 1.7;
+
+        text-align: center;
+    }
+
+    /* Banner */
+
+    .facility-banner {
+        padding-top: 25px;
+    }
+
+    .banner-image {
+        position: relative;
+
+        width: 100%;
+        max-width: 100%;
+
+        border-radius: 20px;
+
+        overflow: hidden;
+    }
+
+    .banner-image img {
+        display: block;
+
+        width: 100%;
+        height: auto;
+
+        object-fit: cover;
+    }
+
+    /* Banner Overlay */
+
+    .banner-overlay {
+        position: absolute;
+
+        inset: 0;
+
+        padding: 40px;
+
+        display: flex;
+        flex-direction: column;
+        justify-content: flex-end;
+
+        background: linear-gradient(to top,
+                rgba(0, 0, 0, .90),
+                rgba(0, 0, 0, .15));
+    }
+
+    .banner-overlay h2 {
+        max-width: 650px;
+
+        font-size: clamp(35px, 5vw, 52px);
+        line-height: 1.05;
+
+        margin-bottom: 12px;
+    }
+
+    .banner-overlay p {
+        max-width: 600px;
+
+        font-size: 16px;
+        line-height: 1.6;
+    }
+
+    /* Facilities */
+
+    .heading {
+        margin-bottom: 45px;
+    }
+
+    .heading h2 {
+        font-size: 45px;
+    }
+
+    .heading p {
+        font-size: 17px;
+    }
+
+    /* Grid */
+
+    .facility-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 25px;
+    }
+
+    .facility-card {
+        padding: 35px 25px;
+    }
+
+    .facility-card h3 {
+        font-size: 25px;
+    }
+
+    .facility-card p {
+        font-size: 16px;
+    }
+}
+
+
+/*==================================================
+        MOBILE
+==================================================*/
+
+@media (max-width: 768px) {
+
+    section {
+        padding: 45px 0;
+    }
+
+    /* IMPORTANT FIX */
+
+    .container {
+        width: 100%;
+        max-width: 100%;
+
+        padding-left: 18px;
+        padding-right: 18px;
+
+        margin: 0 auto;
+    }
+
+
+    /*==================================================
+            SECTION TAG
+    ==================================================*/
+
+    .section-tag {
+
+        width: 100%;
+
+        display: flex;
+        justify-content: center;
+        align-items: center;
+
+        gap: 8px;
+
+        margin-bottom: 15px;
+    }
+
+    .section-tag p {
+
+        margin: 0;
+
+        font-size: 12px;
+
+        letter-spacing: 2px;
+
+        white-space: nowrap;
+
+        text-align: center;
+    }
+
+    .line {
+
+        flex: 0 0 30px;
+
+        width: 30px;
+        height: 2px;
+    }
+
+
+    /*==================================================
+            SECTION TITLE
+    ==================================================*/
+
+    .section-title {
+
+        width: 100%;
+        max-width: 100%;
+
+        padding: 0;
+
+        margin: 0 auto 18px;
+
+        font-size: 36px;
+
+        line-height: 1.08;
+
+        text-align: center;
+
+        /* Prevent overflow */
+
+        overflow-wrap: anywhere;
+        word-break: normal;
+    }
+
+    .section-title span {
+
+        display: block;
+
+        width: 100%;
+
+        max-width: 100%;
+    }
+
+
+    /*==================================================
+            SECTION SUBTITLE
+    ==================================================*/
+
+    .section-subtitle {
+
+        width: 100%;
+        max-width: 100%;
+
+        padding: 0 5px;
+
+        margin: 0 auto;
+
+        font-size: 15px;
+
+        line-height: 1.65;
+
+        text-align: center;
+
+        overflow-wrap: break-word;
+    }
+
+    /*==========================================
+        REDUCE GAP BETWEEN SECTIONS
+==========================================*/
+
+    .facility-banner {
+        padding-bottom: 20px;
+    }
+
+    .our-facilities {
+        padding-top: 20px;
+    }
+
+    .our-facilities .heading {
+        margin-top: 0;
+        margin-bottom: 40px;
+    }
+
+
+    /*==================================================
+            FACILITY BANNER
+    ==================================================*/
+
+    .facility-banner {
+
+        width: 100%;
+
+        padding-top: 20px;
+    }
+
+    .facility-banner .container {
+
+        padding-left: 14px;
+        padding-right: 14px;
+    }
+
+
+    .banner-image {
+
+        position: relative;
+
+        width: 100%;
+        max-width: 100%;
+
+        height: auto;
+
+        border-radius: 18px;
+
+        overflow: hidden;
+    }
+
+
+    .banner-image img {
+
+        display: block;
+
+        width: 100%;
+
+        height: auto;
+
+        max-width: 100%;
+
+        object-fit: cover;
+
+        transform: none;
+    }
+
+
+    /*==================================================
+            BANNER OVERLAY
+    ==================================================*/
+
+    .banner-overlay {
+
+        position: absolute;
+
+        inset: 0;
+
+        width: 100%;
+        height: 100%;
+
+        padding: 22px;
+
+        display: flex;
+
+        flex-direction: column;
+
+        justify-content: flex-end;
+
+        align-items: flex-start;
+
+        background: linear-gradient(to top,
+                rgba(0, 0, 0, .90) 0%,
+                rgba(0, 0, 0, .50) 40%,
+                rgba(0, 0, 0, .05) 100%);
+    }
+
+
+    .banner-overlay h2 {
+
+        width: 100%;
+        max-width: 100%;
+
+        margin: 0 0 8px;
+
+        font-size: 28px;
+
+        line-height: 1.08;
+
+        text-align: left;
+
+        overflow-wrap: break-word;
+    }
+
+
+    .banner-overlay h2 span {
+
+        display: block;
+
+        color: #FFD700;
+    }
+
+
+    .banner-overlay p {
+
+        width: 100%;
+        max-width: 100%;
+
+        margin: 0;
+
+        font-size: 13px;
+
+        line-height: 1.5;
+
+        color: #E5E5E5;
+
+        text-align: left;
+    }
+
+
+    /*==================================================
+            OUR FACILITIES
+    ==================================================*/
+
+    .heading {
+
+        width: 100%;
+
+        margin-bottom: 20px;
+
+        text-align: center;
+    }
+
+
+    .heading h2 {
+
+        font-size: 32px;
+
+        line-height: 1.1;
+
+        margin-bottom: 0px;
+    }
+
+
+    .heading p {
+
+        font-size: 14px;
+
+        line-height: 1.6;
+    }
+
+
+    /*==================================================
+            FACILITY GRID
+    ==================================================*/
+
+    .facility-grid {
+
+        width: 100%;
+
+        display: grid;
+
+        grid-template-columns: 1fr;
+
+        gap: 18px;
+    }
+
+
+    /*==================================================
+            FACILITY CARD
+    ==================================================*/
+
+    .facility-card {
+
+        width: 100%;
+
+        min-width: 0;
+
+        padding: 28px 20px;
+
+        border-radius: 17px;
+
+        text-align: center;
+    }
+
+
+    .facility-card i {
+
+        width: 65px;
+        height: 65px;
+
+        margin: 0 auto 15px;
+
+        font-size: 24px;
+    }
+
+
+    .facility-card h3 {
+
+        font-size: 22px;
+
+        line-height: 1.2;
+
+        margin-bottom: 10px;
+    }
+
+
+    .facility-card p {
+
+        font-size: 14px;
+
+        line-height: 1.6;
+
+        margin: 0;
+    }
+
+
+    /* Disable desktop hover movement */
+
+    .facility-card:hover {
+
+        transform: none;
+    }
+
+    .banner-image:hover img {
+
+        transform: none;
+    }
+}
+
+
+/*==================================================
+        SMALL MOBILE
+==================================================*/
+
+@media (max-width: 480px) {
+
+    section {
+        padding: 35px 0;
+    }
+
+
+    .container {
+
+        width: 100%;
+        padding-top: 40px;
+
+        padding-left: 14px;
+        padding-right: 14px;
+    }
+
+
+    /* Section Tag */
+
+    .section-tag {
+
+        gap: 7px;
+
+        margin-bottom: 13px;
+    }
+
+    .section-tag p {
+
+        font-size: 11px;
+
+        letter-spacing: 1.8px;
+    }
+
+    .line {
+
+        flex: 0 0 25px;
+
+        width: 25px;
+    }
+
+
+    /* Title */
+
+    .section-title {
+
+        font-size: 31px;
+
+        line-height: 1.05;
+
+        padding: 0 2px;
+
+        margin-bottom: 15px;
+    }
+
+
+    .section-title span {
+
+        display: block;
+
+        font-size: 31px;
+    }
+
+
+    /* Subtitle */
+
+    .section-subtitle {
+
+        padding: 0 3px;
+
+        font-size: 14px;
+
+        line-height: 1.6;
+    }
+
+    @media (max-width: 768px) {
+
+    .facility-banner {
+        padding-bottom: 10px;
+    }
+
+    .our-facilities {
+        padding-top: 10px;
+    }
+
+    .our-facilities .heading {
+        margin-bottom: 25px;
+    }
+
+}
+
+
+    /* Banner */
+
+    .facility-banner {
+
+        padding-top: 18px;
+    }
+
+    .facility-banner .container {
+
+        padding-left: 10px;
+        padding-right: 10px;
+    }
+
+
+    .banner-image {
+
+        border-radius: 15px;
+    }
+
+
+    .banner-image img {
+
+        width: 100%;
+
+        height: auto;
+    }
+
+
+    /* Banner Overlay */
+
+    .banner-overlay {
+
+        padding: 18px;
+    }
+
+
+    .banner-overlay h2 {
+
+        font-size: 24px;
+
+        line-height: 1.05;
+
+        margin-bottom: 6px;
+    }
+
+
+    .banner-overlay p {
+
+        font-size: 11px;
+
+        line-height: 1.45;
+    }
+
+
+    /* Heading */
+
+    .heading {
+
+        margin-bottom: 25px;
+    }
+
+
+    .heading h2 {
+
+        font-size: 29px;
+    }
+
+
+    .heading p {
+
+        font-size: 13px;
+    }
+
+
+    /* Cards */
+
+    .facility-grid {
+
+        gap: 13px;
+    }
+
+
+    .facility-card {
+
+        padding: 25px 16px;
+
+        border-radius: 15px;
+    }
+
+
+    .facility-card i {
+
+        width: 60px;
+
+        height: 60px;
+
+        font-size: 22px;
+    }
+
+
+    .facility-card h3 {
+
+        font-size: 20px;
+    }
+
+
+    .facility-card p {
+
+        font-size: 13px;
+
+        line-height: 1.55;
+    }
+}
+
+
+/*==================================================
+        VERY SMALL MOBILE
+==================================================*/
+
+@media (max-width: 360px) {
+
+    .container {
+
+        padding-left: 12px;
+        padding-right: 12px;
+    }
+
+
+    .section-title {
+
+        font-size: 27px;
+    }
+
+
+    .section-title span {
+
+        font-size: 27px;
+    }
+
+
+    .section-tag p {
+
+        font-size: 10px;
+
+        letter-spacing: 1.3px;
+    }
+
+
+    .line {
+
+        flex: 0 0 22px;
+
+        width: 22px;
+    }
+
+
+    .section-subtitle {
+
+        font-size: 13px;
+    }
+
+
+    .banner-overlay {
+
+        padding: 14px;
+    }
+
+
+    .banner-overlay h2 {
+
+        font-size: 20px;
+    }
+
+
+    .banner-overlay p {
+
+        font-size: 10px;
+
+        line-height: 1.4;
+    }
+
+
+    .heading h2 {
+
+        font-size: 26px;
+    }
+
+
+    .facility-card {
+
+        padding: 22px 14px;
+    }
+
+
+    .facility-card h3 {
+
+        font-size: 19px;
+    }
+
+
+    .facility-card p {
+
+        font-size: 12px;
+    }
+}

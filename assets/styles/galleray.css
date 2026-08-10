@@ -1,0 +1,1079 @@
+/*==================================================
+                GOOGLE FONTS
+==================================================*/
+
+@import url(
+'https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@400;500;600;700;800&family=Poppins:wght@300;400;500;600;700&display=swap'
+);
+
+
+/*==================================================
+                    RESET
+==================================================*/
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+
+    font-family: 'Poppins', sans-serif;
+
+    background: #050505;
+
+    color: #fff;
+
+    overflow-x: hidden;
+
+}
+
+body.lightbox-open {
+    overflow: hidden;
+}
+
+img {
+    display: block;
+    max-width: 100%;
+}
+
+button {
+    font-family: inherit;
+}
+
+a {
+    text-decoration: none;
+}
+
+.container {
+
+    width: 100%;
+
+    max-width: 1400px;
+
+    margin: auto;
+
+}
+
+
+
+
+/*==================================================
+                    HERO
+==================================================*/
+
+.gallery-hero {
+
+    padding: 120px 6% 80px;
+
+    text-align: center;
+
+    background:
+        radial-gradient(
+            circle at top right,
+            rgba(255,215,0,.08),
+            transparent 35%
+        );
+
+}
+
+.section-tag {
+
+    display: flex;
+
+    justify-content: center;
+
+    align-items: center;
+
+    gap: 18px;
+
+    margin-bottom: 25px;
+
+}
+
+.section-tag p {
+
+    color: #FFD700;
+
+    letter-spacing: 5px;
+
+    font-size: 16px;
+
+    font-weight: 700;
+
+}
+
+.line {
+
+    width: 80px;
+
+    height: 2px;
+
+    background: #FFD700;
+
+}
+
+.gallery-hero h1 {
+
+    font-family:
+        'Barlow Condensed',
+        sans-serif;
+
+    font-size:
+        clamp(60px,8vw,110px);
+
+    line-height: .9;
+
+    font-weight: 800;
+
+    text-transform: uppercase;
+
+}
+
+.gallery-hero h1 span {
+
+    color: #FFD700;
+
+}
+
+.gallery-hero > .container > p {
+
+    max-width: 700px;
+
+    margin: 30px auto 0;
+
+    color: #aaa;
+
+    line-height: 1.8;
+
+    font-size: 18px;
+
+}
+
+
+/*==================================================
+                FILTER BUTTONS
+==================================================*/
+
+.gallery-filter-section {
+
+    padding: 10 6% 80px;
+
+}
+
+.gallery-filters {
+
+    display: flex;
+
+    justify-content: center;
+
+    gap: 15px;
+
+    flex-wrap: wrap;
+
+}
+
+.filter-btn {
+
+    padding: 15px 28px;
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 10px;
+
+    color: #aaa;
+
+    background: #101010;
+
+    border: 1px solid
+        rgba(255,255,255,.1);
+
+    border-radius: 40px;
+
+    cursor: pointer;
+
+    text-transform: uppercase;
+
+    font-size: 13px;
+
+    font-weight: 700;
+
+    transition: .35s;
+
+}
+
+.filter-btn i {
+
+    color: #FFD700;
+
+}
+
+.filter-btn:hover,
+.filter-btn.active {
+
+    color: #111;
+
+    background: #FFD700;
+
+    border-color: #FFD700;
+
+    box-shadow:
+        0 10px 30px
+        rgba(255,215,0,.2);
+
+}
+
+.filter-btn:hover i,
+.filter-btn.active i {
+
+    color: #111;
+
+}
+
+
+/*==================================================
+                GALLERY SECTION
+==================================================*/
+
+.gallery-section {
+
+    padding: 50px 6% 110px;
+
+}
+
+.gallery-heading {
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 25px;
+
+    margin-bottom: 45px;
+
+}
+
+.gallery-heading > span {
+
+    font-family:
+        'Barlow Condensed',
+        sans-serif;
+
+    color: #FFD700;
+
+    font-size: 22px;
+
+    font-weight: 700;
+
+}
+
+.gallery-heading h2 {
+
+    font-family:
+        'Barlow Condensed',
+        sans-serif;
+
+    font-size: 55px;
+
+    text-transform: uppercase;
+
+    line-height: 1;
+
+}
+
+.gallery-heading h2 strong {
+
+    color: #FFD700;
+
+}
+
+.gallery-heading p {
+
+    color: #888;
+
+    margin-top: 10px;
+
+    font-size: 15px;
+
+}
+
+
+/*==================================================
+                IMAGE GRID
+==================================================*/
+
+.gallery-grid {
+
+    display: grid;
+
+    grid-template-columns:
+        repeat(2, 1fr);
+
+    gap: 25px;
+
+}
+
+
+/*==================================================
+                IMAGE CARD
+==================================================*/
+
+.gallery-card {
+
+    position: relative;
+
+    height: 440px;
+
+    overflow: hidden;
+
+    object-position: center;
+
+    border-radius: 22px;
+
+    background: #111;
+
+    border: 1px solid
+        rgba(255,215,0,.12);
+
+    cursor: pointer;
+
+
+    transition: .5s;
+
+}
+
+.gallery-card img {
+
+    width: 100%;
+
+    height: 100%;
+    object-position: center 25%;
+
+    object-fit: cover;
+
+    transition:
+        transform .8s ease;
+
+}
+
+.gallery-card:hover img {
+
+    transform: scale(1.08);
+
+}
+
+.gallery-card:hover {
+
+    border-color: #FFD700;
+
+    box-shadow:
+        0 25px 60px
+        rgba(0,0,0,.5);
+
+
+
+        /*==========================================
+        GALLERY SCROLL EFFECT
+==========================================*/
+
+.gallery-card {
+
+    opacity: 0;
+
+    transform: translateY(70px) scale(.96);
+
+    transition:
+        opacity .7s ease,
+        transform .7s cubic-bezier(.22, 1, .36, 1);
+
+}
+
+/* When card enters viewport */
+
+.gallery-card.show {
+
+    opacity: 1;
+
+    transform: translateY(0) scale(1);
+
+}
+
+
+/*==========================================
+        IMAGE HOVER EFFECT
+==========================================*/
+
+.gallery-card img {
+
+    width: 100%;
+
+    height: 100%;
+
+    object-fit: cover;
+
+    transition: transform .7s ease;
+
+}
+
+.gallery-card:hover img {
+
+    transform: scale(1.06);
+
+}
+
+}
+
+
+/*==================================================
+                IMAGE OVERLAY
+==================================================*/
+
+.image-overlay {
+
+    position: absolute;
+
+    inset: 0;
+
+    padding: 30px;
+
+    display: flex;
+
+    flex-direction: column;
+
+    justify-content: flex-end;
+
+    background:
+        linear-gradient(
+            transparent 35%,
+            rgba(0,0,0,.9)
+        );
+
+}
+
+.image-overlay > span {
+
+    color: #FFD700;
+
+    font-size: 12px;
+
+    font-weight: 700;
+
+    letter-spacing: 2px;
+
+    margin-bottom: 8px;
+
+}
+
+.image-overlay h3 {
+
+    font-family:
+        'Barlow Condensed',
+        sans-serif;
+
+    font-size: 38px;
+
+    text-transform: uppercase;
+
+}
+
+.image-overlay p {
+
+    color: #ccc;
+
+    font-size: 13px;
+
+    margin-top: 5px;
+
+}
+
+.view-image {
+
+    position: absolute;
+
+    top: 25px;
+
+    right: 25px;
+
+    width: 45px;
+
+    height: 45px;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    border-radius: 50%;
+
+    border: 1px solid
+        rgba(255,215,0,.6);
+
+    color: #FFD700;
+
+    background: rgba(0,0,0,.5);
+
+    cursor: pointer;
+
+    transition: .35s;
+
+}
+
+.gallery-card:hover
+.view-image {
+
+    background: #FFD700;
+
+    color: #111;
+
+    transform: rotate(10deg);
+
+}
+
+/*==========================================
+        SCROLL ANIMATION
+==========================================*/
+
+.hidden{
+
+    opacity:0;
+
+    transform:translateY(80px);
+
+    transition:all .8s ease;
+
+}
+
+.show{
+
+    opacity:1;
+
+    transform:translateY(0);
+
+}
+
+/*==========================================
+        RIPPLE EFFECT
+==========================================*/
+
+.btn{
+
+    position:relative;
+
+    overflow:hidden;
+
+}
+
+.ripple{
+
+    position:absolute;
+
+    width:15px;
+    height:15px;
+
+    border-radius:50%;
+
+    background:rgba(255,255,255,.45);
+
+    transform:translate(-50%,-50%) scale(0);
+
+    animation:ripple .6s linear;
+
+}
+
+@keyframes ripple{
+
+    to{
+
+        transform:translate(-50%,-50%) scale(18);
+
+        opacity:0;
+
+    }
+
+}
+
+/*==========================================
+        SCROLL TO TOP BUTTON
+==========================================*/
+
+.top-btn{
+
+    position:fixed;
+
+    right:30px;
+
+    bottom:30px;
+
+    width:55px;
+
+    height:55px;
+
+    border:none;
+
+    border-radius:50%;
+
+    background:#FFD700;
+
+    color:#111;
+
+    font-size:20px;
+
+    cursor:pointer;
+
+    opacity:0;
+
+    visibility:hidden;
+
+    transition:.4s;
+
+    z-index:999;
+
+    box-shadow:0 10px 30px rgba(255,215,0,.35);
+
+}
+
+.show-top{
+
+    opacity:1;
+
+    visibility:visible;
+
+}
+
+.top-btn:hover{
+
+    transform:translateY(-6px);
+
+    background:#fff;
+
+}
+/*==================================================
+                RESPONSIVE
+==================================================*/
+
+@media(max-width:1100px){
+
+.equipment-wrapper{
+    grid-template-columns:1fr;
+}
+
+.equipment-content{
+    text-align:center;
+}
+
+.equipment-list{
+    grid-template-columns:1fr 1fr;
+}
+
+.why-grid{
+    grid-template-columns:repeat(2,1fr);
+}
+
+}
+
+@media(max-width:768px){
+
+.equipment-content h2{
+    font-size:42px;
+}
+
+.equipment-image img{
+    height:450px;
+}
+
+.equipment-list{
+    grid-template-columns:1fr;
+}
+
+.why-grid{
+    grid-template-columns:1fr;
+}
+
+.hour-row{
+    flex-direction:column;
+    gap:10px;
+    text-align:center;
+}
+
+.hour-row span,
+.hour-row strong{
+    font-size:18px;
+}
+
+}
+
+@media(max-width:480px){
+
+.equipment-content h2{
+    font-size:34px;
+}
+
+.small-heading{
+    font-size:15px;
+}
+
+.equipment-content p{
+    font-size:16px;
+}
+
+.why-card{
+    padding:35px 20px;
+}
+
+.why-card h3{
+    font-size:24px;
+}
+
+.why-card p{
+    font-size:15px;
+}
+
+}
+
+
+/*==================================================
+                    LIGHTBOX
+==================================================*/
+
+.lightbox {
+
+    position: fixed;
+
+    inset: 0;
+
+    z-index: 5000;
+
+    display: none;
+
+    align-items: center;
+
+    justify-content: center;
+
+    padding: 40px;
+
+    background:
+        rgba(0,0,0,.95);
+
+}
+
+.lightbox.show {
+
+    display: flex;
+
+}
+
+.lightbox img {
+
+    max-width: 90vw;
+
+    max-height: 85vh;
+
+    object-fit: contain;
+
+    border-radius: 10px;
+
+    box-shadow:
+        0 30px 80px
+        rgba(0,0,0,.8);
+
+}
+
+.lightbox-close,
+.lightbox-prev,
+.lightbox-next {
+
+    position: absolute;
+
+    width: 50px;
+
+    height: 50px;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    border-radius: 50%;
+
+    border: 1px solid #FFD700;
+
+    color: #FFD700;
+
+    background: #111;
+
+    cursor: pointer;
+
+    font-size: 18px;
+
+    transition: .3s;
+
+}
+
+.lightbox-close {
+
+    top: 25px;
+
+    right: 30px;
+
+}
+
+.lightbox-prev {
+
+    left: 30px;
+
+    top: 50%;
+
+    transform: translateY(-50%);
+
+}
+
+.lightbox-next {
+
+    right: 30px;
+
+    top: 50%;
+
+    transform: translateY(-50%);
+
+}
+
+.lightbox-close:hover,
+.lightbox-prev:hover,
+.lightbox-next:hover {
+
+    background: #FFD700;
+
+    color: #111;
+
+}
+
+
+
+/*==================================================
+                    TABLET
+==================================================*/
+
+@media(max-width:992px) {
+
+    
+
+    .gallery-grid {
+
+        gap: 18px;
+
+    }
+
+    .gallery-card {
+
+        height: 360px;
+
+    }
+
+    .gallery-heading h2 {
+
+        font-size: 45px;
+
+    }
+
+}
+
+
+/*==================================================
+                    MOBILE
+==================================================*/
+
+@media(max-width:768px) {
+
+
+    .gallery-hero {
+
+        padding:
+            80px 6% 60px;
+
+    }
+
+    .gallery-hero h1 {
+
+        font-size: 58px;
+
+    }
+
+    .gallery-hero > .container > p {
+
+        font-size: 15px;
+
+    }
+
+    .gallery-filter-section {
+
+        padding-bottom: 50px;
+
+    }
+
+    .gallery-filters {
+
+        gap: 10px;
+
+    }
+
+    .filter-btn {
+
+        padding:
+            12px 18px;
+
+        font-size: 11px;
+
+    }
+
+    .gallery-section {
+
+        padding:
+            40px 6% 50px;
+
+    }
+
+    .gallery-grid {
+
+        grid-template-columns: 1fr;
+
+    }
+
+    .gallery-card {
+
+        height: 350px;
+
+    }
+
+    .gallery-heading {
+
+        gap: 15px;
+
+    }
+
+    .gallery-heading h2 {
+
+        font-size: 38px;
+
+    }
+
+    .gallery-heading p {
+
+        font-size: 13px;
+
+    }
+
+}
+
+
+/*==================================================
+                SMALL MOBILE
+==================================================*/
+
+@media(max-width:480px) {
+
+    .logo {
+
+        font-size: 27px;
+
+    }
+
+    .gallery-hero h1 {
+
+        font-size: 50px;
+
+    }
+
+    .section-tag p {
+
+        font-size: 12px;
+
+        letter-spacing: 3px;
+
+    }
+
+    .line {
+
+        width: 40px;
+
+    }
+
+    .gallery-filters {
+
+        display: grid;
+
+        grid-template-columns:
+            repeat(3,1fr);
+
+    }
+
+    .filter-btn {
+
+        padding: 12px 5px;
+
+        justify-content: center;
+
+        flex-direction: column;
+
+        gap: 5px;
+
+    }
+
+    .gallery-card {
+
+        height: 290px;
+
+    }
+
+    .image-overlay {
+
+        padding: 20px;
+
+    }
+
+    .image-overlay h3 {
+
+        font-size: 30px;
+
+    }
+
+    .view-image {
+
+        width: 40px;
+
+        height: 40px;
+
+        top: 15px;
+
+        right: 15px;
+
+    }
+
+    .lightbox {
+
+        padding: 20px;
+
+    }
+
+    .lightbox-prev {
+
+        left: 10px;
+
+    }
+
+    .lightbox-next {
+
+        right: 10px;
+
+    }
+
+}
+
